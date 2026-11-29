@@ -940,6 +940,10 @@ footer hr {
   flex-wrap: wrap;
   font-size: 12px;
 }
+.footer-bottom span {
+  display:flex;
+  gap: 6px;
+}
 .floating-call {
   position: fixed;
   right: 22px;
